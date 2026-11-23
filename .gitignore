@@ -1,0 +1,22 @@
+/target/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Model and ledger binaries
+*.onnx
+*.gguf
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Local datasets and model folders
+/datasets/
+/incoming/
+/models/
+/mnt/data/
+
+*.tmp
+.DS_Store
