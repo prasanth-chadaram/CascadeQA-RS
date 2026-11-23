@@ -1,0 +1,47 @@
+[package]
+name = "cascadeqa"
+version = "0.1.0"
+edition = "2021"
+description = "CascadeQA-RS: hybrid Rust + Python offline industrial quality inspection"
+
+[lib]
+name = "cascadeqa"
+path = "src/lib.rs"
+# No doctests in this crate; also avoids a rustdoc/libLLVM dependency at test time.
+doctest = false
+
+[[bin]]
+name = "cascadeqa"
+path = "src/main.rs"
+
+[[bin]]
+name = "cascadeqa-verify"
+path = "src/bin/verify.rs"
+
+[dependencies]
+# ort (ONNX Runtime Rust bindings). We explicitly pick features:
+#   - download-binaries : build script fetches a prebuilt static ORT (1.31) so
+#     `cargo build` works out of the box. For a fully air-gapped build, drop this
+#     feature, enable `load-dynamic`, and set ORT_LIB_LOCATION at build time.
+#   - tls-rustls        : avoid a system OpenSSL dependency during the download.
+#   - api-31            : pin the ORT C API surface to the downloaded binary.
+#   - ndarray           : zero-copy-ish tensor views for input/output buffers.
+ort = { version = "2.0.0-rc.15", default-features = false, features = [
+    "std", "ndarray", "tracing", "download-binaries", "tls-rustls", "api-31",
+] }
+
+# Pin ureq globally: ort-sys also depends on ureq ^3.1, and newer 3.5.x requires
+# webpki-roots ^1.0.10 which may be unavailable in offline mirrors. 3.3.0 is
+# enough for plain localhost HTTP and keeps the dependency graph resolvable.
+ureq = { version = "=3.3.0", default-features = false, features = ["rustls", "json", "gzip"] }
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp"] }
+ndarray = "0.17"
+rusqlite = { version = "0.32", features = ["bundled"] }
+sha2 = "0.10"
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
+anyhow = "1"

@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/edge_gatekeeper"]
+
+# Edge profile: optimize for speed and a small resident binary. LTO + single
+# codegen unit cost build time but reduce binary size and improve inlining of
+# the hot preprocess -> ort::Session::run path.
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

@@ -1,0 +1,25 @@
+{
+  "input_dir": "incoming",
+  "model_path": "models/mtd_mobilenetv3_int8.onnx",
+  "mock_onnx": false,
+  "detector_mode": false,
+  "input_size": 224,
+  "mean": [0.485, 0.456, 0.406],
+  "std": [0.229, 0.224, 0.225],
+  "defect_class_index": 1,
+  "defect_threshold": 0.1982,
+  "borderline_band": 0.12,
+  "vlm_backend": {
+    "kind": "llama_server",
+    "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+    "model_alias": null
+  },
+  "vlm_timeout_ms": 30000,
+  "vlm_max_tokens": 256,
+  "roi_max_side": 384,
+  "ledger_path": "audit_ledger.db",
+  "watch": false,
+  "poll_ms": 250,
+  "dashboard_every": 50,
+  "threads": 2
+}
