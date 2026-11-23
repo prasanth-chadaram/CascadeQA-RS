@@ -1,0 +1,43 @@
+{
+  "dataset_root": "$DATA_DIR/mtd",
+  "splits": {
+    "classes": 6,
+    "train": 968,
+    "val": 108,
+    "test": 268
+  },
+  "threshold": 0.1982,
+  "val": {
+    "tp": 30,
+    "fn": 0,
+    "fp": 15,
+    "tn": 63,
+    "recall": 1.0,
+    "fpr": 0.1923,
+    "precision": 0.6667,
+    "accuracy": 0.8611
+  },
+  "test_fp32": {
+    "tp": 76,
+    "fn": 2,
+    "fp": 21,
+    "tn": 169,
+    "recall": 0.9744,
+    "fpr": 0.1105,
+    "precision": 0.7835,
+    "accuracy": 0.9142
+  },
+  "test_int8": {
+    "tp": 76,
+    "fn": 2,
+    "fp": 24,
+    "tn": 166,
+    "recall": 0.9744,
+    "fpr": 0.1263,
+    "precision": 0.76,
+    "accuracy": 0.903
+  },
+  "fp32_int8_prediction_agreement": 0.9739,
+  "fp32_bytes": 6094002,
+  "int8_bytes": 3952802
+}

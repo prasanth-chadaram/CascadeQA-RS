@@ -1,0 +1,68 @@
+CascadeQA-RS: stage1=onnx stage2=llama-server ledger=$LEDGER
+defect_MT_Blowhole.jpg score=0.920 s1=17.45ms s2=11551.61ms REVIEW {"defect_type":"blowhole","severity":"minor","probable_root_cause":"The blowhole is too sm
+defect_MT_Break.jpg score=0.872 s1=9.74ms s2=5771.57ms REVIEW {"defect_type":"blowhole","severity":"minor","probable_root_cause":"unstable foundation","
+defect_MT_Crack.jpg score=0.961 s1=10.11ms s2=5926.89ms REVIEW {"defect_type":"blowhole","severity":"minor","probable_root_cause":"The blowhole is too sm
+defect_MT_Fray.jpg score=0.747 s1=10.57ms s2=6544.90ms REVIEW {"defect_type":"blowhole","severity":"minor","probable_root_cause":"The blowhole is not pr
+defect_MT_Uneven.jpg score=0.240 s1=9.81ms s2=6661.86ms REVIEW {"defect_type":"blowhole","severity":"minor","probable_root_cause":"The blowhole is too sm
+normal_001.jpg score=0.011 s1=7.60ms s2=0.00ms PASS bypass
+normal_002.jpg score=0.015 s1=12.37ms s2=0.00ms PASS bypass
+normal_003.jpg score=0.004 s1=12.95ms s2=0.00ms PASS bypass
+normal_004.jpg score=0.069 s1=7.90ms s2=0.00ms PASS bypass
+normal_005.jpg score=0.098 s1=9.56ms s2=0.00ms PASS bypass
+normal_006.jpg score=0.068 s1=10.76ms s2=0.00ms PASS bypass
+normal_007.jpg score=0.007 s1=12.30ms s2=0.00ms PASS bypass
+normal_008.jpg score=0.137 s1=10.90ms s2=0.00ms PASS bypass
+normal_009.jpg score=0.073 s1=10.11ms s2=0.00ms PASS bypass
+normal_010.jpg score=0.039 s1=8.33ms s2=0.00ms PASS bypass
+normal_011.jpg score=0.076 s1=7.86ms s2=0.00ms PASS bypass
+normal_012.jpg score=0.019 s1=6.89ms s2=0.00ms PASS bypass
+normal_013.jpg score=0.008 s1=7.67ms s2=0.00ms PASS bypass
+normal_014.jpg score=0.018 s1=9.13ms s2=0.00ms PASS bypass
+normal_015.jpg score=0.007 s1=9.29ms s2=0.00ms PASS bypass
+normal_016.jpg score=0.035 s1=8.98ms s2=0.00ms PASS bypass
+normal_017.jpg score=0.004 s1=7.36ms s2=0.00ms PASS bypass
+normal_018.jpg score=0.002 s1=9.04ms s2=0.00ms PASS bypass
+normal_019.jpg score=0.050 s1=7.74ms s2=0.00ms PASS bypass
+normal_020.jpg score=0.028 s1=8.30ms s2=0.00ms PASS bypass
+normal_021.jpg score=0.029 s1=8.98ms s2=0.00ms PASS bypass
+normal_022.jpg score=0.006 s1=8.54ms s2=0.00ms PASS bypass
+normal_023.jpg score=0.028 s1=7.91ms s2=0.00ms PASS bypass
+normal_024.jpg score=0.036 s1=6.13ms s2=0.00ms PASS bypass
+normal_025.jpg score=0.004 s1=7.69ms s2=0.00ms PASS bypass
+normal_026.jpg score=0.106 s1=6.10ms s2=0.00ms PASS bypass
+normal_027.jpg score=0.070 s1=5.87ms s2=0.00ms PASS bypass
+normal_028.jpg score=0.007 s1=7.62ms s2=0.00ms PASS bypass
+normal_029.jpg score=0.054 s1=5.74ms s2=0.00ms PASS bypass
+normal_030.jpg score=0.052 s1=5.88ms s2=0.00ms PASS bypass
+normal_031.jpg score=0.025 s1=8.16ms s2=0.00ms PASS bypass
+normal_032.jpg score=0.036 s1=6.64ms s2=0.00ms PASS bypass
+normal_033.jpg score=0.098 s1=6.30ms s2=0.00ms PASS bypass
+normal_034.jpg score=0.190 s1=6.12ms s2=0.00ms PASS bypass
+normal_035.jpg score=0.029 s1=7.71ms s2=0.00ms PASS bypass
+normal_036.jpg score=0.139 s1=10.46ms s2=0.00ms PASS bypass
+normal_037.jpg score=0.007 s1=7.07ms s2=0.00ms PASS bypass
+normal_038.jpg score=0.028 s1=7.70ms s2=0.00ms PASS bypass
+normal_039.jpg score=0.016 s1=6.98ms s2=0.00ms PASS bypass
+normal_040.jpg score=0.044 s1=6.05ms s2=0.00ms PASS bypass
+normal_041.jpg score=0.320 s1=5.78ms s2=5670.62ms REVIEW {"defect_type":"blowhole","severity":"minor","probable_root_cause":"The blowhole is too sm
+normal_042.jpg score=0.076 s1=11.30ms s2=0.00ms PASS bypass
+normal_043.jpg score=0.086 s1=17.42ms s2=0.00ms PASS bypass
+normal_044.jpg score=0.006 s1=18.30ms s2=0.00ms PASS bypass
+normal_045.jpg score=0.007 s1=15.76ms s2=0.00ms PASS bypass
+
+========================================================
+  CascadeQA-RS  |  edge inspection summary
+--------------------------------------------------------
+  Total inspected ......................... 50
+  VLM bypassed (Stage 1 only) ............ 44 (88.0%)
+  VLM dispatched .......................... 6
+  Stage-1 latency ......................... 9.10 ms avg / 18.30 ms max
+  Stage-2 dispatch ........................ 7021.24 ms avg / 11551.61 ms max
+  Stage-2 trigger path (E2E) .............. 7043.15 ms avg
+  Dispositions ............................ 0 reject / 6 review
+  Ledger blocks ........................... 50
+  Model file .............................. 3860.2 KiB
+  RSS (this process) ...................... 42.1 MiB
+  System RAM in use (incl. VLM) ........... 4129.1 MiB
+========================================================
+verify-chain: OK  (50 blocks, head a6f8ca92cb92ef43)

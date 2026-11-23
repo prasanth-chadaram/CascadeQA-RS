@@ -1,0 +1,7 @@
+Audit ledger: $LEDGER.tampered
+  Blocks ......... 50
+  First event .... Some("2026-11-23T04:56:32.704Z")
+  Last event ..... Some("2026-11-23T04:57:04.051Z")
+  Head hash ...... a6f8ca92cb92ef43259f2c287772d01eeb81246af40e806714ec320b62145e13
+  Chain .......... FAILED
+    ! block 1: hash mismatch (stored 3ef12223470673e226c744149bf5cc2d0469669693725e54b16d9c4c4482b7fc, recomputed 78f8db34af9dca751e1679dd98e88023a457b698730f40d3380d8af9b59be410)

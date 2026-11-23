@@ -1,0 +1,6 @@
+Audit ledger: $LEDGER
+  Blocks ......... 50
+  First event .... Some("2026-11-23T04:56:32.704Z")
+  Last event ..... Some("2026-11-23T04:57:04.051Z")
+  Head hash ...... a6f8ca92cb92ef43259f2c287772d01eeb81246af40e806714ec320b62145e13
+  Chain .......... OK
