@@ -10,6 +10,9 @@ VLM, and every decision lands in a tamper-evident SQLite hash chain.
 Normal tile plus blowhole, crack, break, fray and uneven defects from the
 Magnetic Tile Defects dataset.
 
+A 20-second [terminal demo](assets/cascadeqa_demo.mp4) shows the 50-image batch
+in mock-VLM mode, then a clean ledger check (exit 0) and a tampered one (exit 1).
+
 ## Verified results
 
 Measured on the target-class CPU (i3-1005G1, 2C/4T, no GPU) with the real MTD
